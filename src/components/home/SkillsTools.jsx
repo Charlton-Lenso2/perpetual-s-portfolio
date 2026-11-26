@@ -2,15 +2,14 @@ import Container from "../Container";
 import Reveal from "../Reveal";
 
 const skills = [
-  "Social media marketing",
-  "Content creation & strategy",
-  "Copywriting",
-  "Campaign planning",
-  "Audience & market research",
-  "Customer journey mapping",
-  "SEO & keyword research",
-  "Email marketing",
-  "Branding & visual design",
+  "Marketing Strategy",
+  "Content Strategy",
+  "SEO",
+  "Social Media",
+  "Analytics",
+  "CRM & Automation",
+  "UX Thinking",
+  "AI & Technology",
 ];
 
 const tools = [

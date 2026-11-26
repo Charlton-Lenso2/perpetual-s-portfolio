@@ -21,14 +21,12 @@ export const contact = {
   email: "pepertua.rojasi@gmail.com",
   phone: "+263 778 426 922",
   phoneHref: "tel:+263778426922 ",
-  whatsapp: "https://wa.me/0778426922",
+  whatsapp: "https://wa.me/0710318199",
   location: "Harare, Zimbabwe",
   linkedin: "https://www.linkedin.com/in/pepertua-rojasi",
 };
-
 /**
- * Contact channels that are genuinely live. Instagram and TikTok are
- * intentionally absent — no verified accounts exist, so no links are shown.
+ * Contact channels that are genuinely live.
  */
 export const socials = [
   {
@@ -44,13 +42,6 @@ export const socials = [
     icon: FaWhatsapp,
     external: true,
     isProfile: true,
-  },
-  {
-    label: "Email",
-    href: `mailto:${contact.email}`,
-    icon: Mail,
-    external: false,
-    isProfile: false,
   },
 ];
 

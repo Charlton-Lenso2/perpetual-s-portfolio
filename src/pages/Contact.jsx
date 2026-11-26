@@ -18,6 +18,11 @@ const contactDetails = [
     href: contact.phoneHref,
   },
   { icon: MapPin, label: "Location", value: contact.location },
+  {
+    icon: MapPin,
+    label: "Harare, Zimbabwe",
+    value: contact.location,
+  },
 ];
 
 export default function Contact() {
@@ -55,8 +60,7 @@ export default function Contact() {
                 </span>
               </h1>
               <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted sm:text-base">
-                Have a project, an opportunity, or an idea you’d like to talk
-                through? I’d love to hear from you.
+                Have a project in mind, need strategic guidance, or want to discuss a potential collaboration? Send a message and let's start the conversation.
               </p>
             </div>
 
@@ -69,7 +73,7 @@ export default function Contact() {
                       name="name"
                       type="text"
                       autoComplete="name"
-                      placeholder="Your name"
+                      placeholder="John Doe"
                       value={form.name}
                       onChange={handleChange}
                       required
@@ -82,7 +86,7 @@ export default function Contact() {
                       name="email"
                       type="email"
                       autoComplete="email"
-                      placeholder="you@example.com"
+                      placeholder="john@example.com"
                       value={form.email}
                       onChange={handleChange}
                       required
