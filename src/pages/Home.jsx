@@ -97,7 +97,7 @@ function Hero() {
               className="h-full w-full object-cover"
             />
             <span className="absolute bottom-4 left-4 rounded-full border border-white/40 bg-paper/90 px-4 py-2 text-xs font-medium text-ink backdrop-blur-sm md:bottom-6 md:left-6">
-              Perpetual Rojasi
+              Pepertua Rojasi
             </span>
           </div>
         </motion.div>

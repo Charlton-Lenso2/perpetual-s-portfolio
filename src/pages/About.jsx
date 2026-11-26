@@ -40,7 +40,7 @@ export default function About() {
               </span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-              I'm Perpetual, a digital marketer based in Harare, Zimbabwe.
+              I'm Pepertua, a digital marketer based in Harare, Zimbabwe.
               I'm drawn to the meeting point between people, good stories, and
               the digital spaces where ideas travel.
             </p>

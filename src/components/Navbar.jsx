@@ -18,7 +18,7 @@ export default function Navbar({ theme, onToggleTheme }) {
     <header className="fixed inset-x-0 top-4 z-50 px-4">
       <div className="mx-auto flex max-w-5xl items-center justify-between rounded-full border border-line bg-paper/80 px-5 py-3 shadow-[0_8px_30px_rgba(0,0,0,0.04)] backdrop-blur-xl">
         <Link to="/" className="font-serif text-2xl italic tracking-tight">
-          Perpetual<span className="text-accent">.</span>
+          Pepertua<span className="text-accent">.</span>
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">
