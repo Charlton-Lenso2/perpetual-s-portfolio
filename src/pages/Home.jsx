@@ -53,7 +53,7 @@ function Hero() {
             variants={item}
             className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg"
           >
-            I&apos;m Perpetual, a digital marketer based in Harare, building
+            I&apos;m Pepertua, a digital marketer based in Harare, building
             campaigns across social media, content, branding and digital
             advertising.
           </motion.p>

@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="flex flex-col gap-8 rounded-[2rem] border border-line bg-paper px-6 py-8 md:px-10">
           <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
             <Link to="/" className="font-serif text-3xl italic tracking-tight">
-              Pepertual<span className="text-accent">.</span>
+              Pepertua<span className="text-accent">.</span>
             </Link>
 
             <nav className="flex flex-wrap gap-x-6 gap-y-1 text-sm text-muted">
